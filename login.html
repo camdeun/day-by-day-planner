@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#f8f7fb"><title>Sign in | Day by Day</title><link rel="stylesheet" href="style.css"><script src="account.js"></script></head>
+<body class="account-page">
+ <main class="account-shell">
+  <section class="account-card" aria-labelledby="accountTitle">
+   <div class="account-brand"><span class="brandmark" aria-hidden="true">✳</span><div><strong>day by day</strong><small>YOUR DAILY PLANNER</small></div></div>
+   <h1 id="accountTitle">Create your planner</h1>
+   <p id="accountIntro">Choose the username and password you’ll use every time you open your planner.</p>
+   <form id="accountForm">
+    <label for="accountUsername">Username</label>
+    <input id="accountUsername" name="username" type="text" autocomplete="username" required maxlength="40" placeholder="Your name">
+    <label for="accountPassword">Password</label>
+    <input id="accountPassword" name="password" type="password" autocomplete="new-password" required minlength="8" maxlength="128" placeholder="At least 8 characters">
+    <div id="accountConfirmGroup">
+     <label for="accountConfirm">Confirm password</label>
+     <input id="accountConfirm" name="confirmPassword" type="password" autocomplete="new-password" required minlength="8" maxlength="128" placeholder="Re-enter your password">
+    </div>
+    <div class="password-toggle">
+     <input type="checkbox" id="showPassword" aria-controls="accountPassword accountConfirm">
+     <label for="showPassword">Show password</label>
+    </div>
+    <p class="account-error" id="accountError" role="alert" hidden></p>
+    <button type="submit" class="primary" id="accountSubmit">Create planner</button>
+   </form>
+   <p class="account-notice" id="accountNotice">One account per browser. Your username and password cannot be changed here. There is no password recovery; choose a unique password you can remember.</p>
+   <p class="account-privacy">This is a local privacy lock, not a secure online account. Data stays in this browser and can be accessed or removed through browser settings. Avoid storing sensitive information.</p>
+  </section>
+ </main>
+ <script src="login.js"></script>
+</body></html>
